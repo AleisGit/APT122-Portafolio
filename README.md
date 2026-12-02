@@ -24,6 +24,10 @@ Fase 2/
     ├── 2.4_GuiaEstudiante_Fase 2_DesarrolloProyecto APT_G3.docx
     └── 2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT_G3.docx
 
+Fase 3/
+└── Evidencias Individuales/
+    └── Mora_Guillermo_3.1_APT122_DiarioReflexionFase3.docx
+
 Evidencia Proyecto/
 ├── Presentación Proyecto.pptx                             presentación del proyecto, Fase 2
 ├── Fichas_Iteración/
@@ -38,7 +42,8 @@ Evidencia Proyecto/
 │   ├── Resguardo_Datos_Personales_Equipo3.docx
 │   ├── Avance_Plan_BukLearning_Equipo3_14-10-2026.pptx
 │   ├── Documentacion_Tecnica_App.md                       arquitectura, roles, pruebas y seguridad
-│   └── API_Endpoints.md                                   las 29 operaciones de la API
+│   ├── API_Endpoints.md                                   las 29 operaciones de la API
+│   └── Arquitectura_4+1_BukLearning_Equipo3.docx y .pdf   vistas 4+1 de la versión final, con diagramas UML
 ├── Evidencias_Sistema_Aplicacion/                          versión 1.0
 │   ├── README.md                                          capturas, pruebas y dónde corre
 │   ├── 01 a 10 (12 capturas)                              las pantallas de cada rol
