@@ -1,0 +1,25 @@
+Pruebas de la API de Buk Learning (versión final), 02-12-2026 17:24 hora de Chile
+Comando: python -m pytest (base de prueba buk_learning_test, aparte de la de desarrollo)
+
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Projects\Personal Projects\buk-learning\backend
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.15.1
+collected 129 items
+
+tests\test_auditoria.py .....                                            [  3%]
+tests\test_auth.py ...........                                           [ 12%]
+tests\test_cargas.py ..............                                      [ 23%]
+tests\test_cartera.py ................                                   [ 35%]
+tests\test_conciliacion.py .......                                       [ 41%]
+tests\test_configuracion.py ....                                         [ 44%]
+tests\test_empresas.py ...........                                       [ 52%]
+tests\test_miembros.py ...............                                   [ 64%]
+tests\test_notificaciones.py ......                                      [ 68%]
+tests\test_polizas.py ..........                                         [ 76%]
+tests\test_prediccion.py ....................                            [ 92%]
+tests\test_seguimiento.py ..........                                     [100%]
+
+============================ 129 passed in 25.74s =============================

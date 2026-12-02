@@ -1,0 +1,47 @@
+Recorrido de los 5 casos de la presentación final en el servidor publicado en AWS, el 01-12-2026.
+Datos iniciales: Transportes Andes SpA (POL-1001, Salud) y Alimentos del Sur Ltda. (POL-1002, Dental),
+con la cartera en 70,0 %. Cada caso parte donde terminó el anterior.
+
+Resultado: los 5 casos pasaron.
+
+Caso 1, Cargar (OE1)
+- Carga N.º 1, Ejemplo_Carga_BukLearning.xlsx: «Revisada, sin problemas.» 7 filas leídas: 1 empresa nueva,
+  3 pólizas nuevas y 3 reportes de aseguradora.
+- Cómo cambia la cartera, al cierre del 3T 2026 y sin guardar nada: siniestralidad de 70,0 % a 80,0 %
+  (+10,0 pts); pólizas sobre el umbral, de 0 a 2.
+- «Carga confirmada.» Constructora Pacífico S.A. quedó como EMP-0003.
+- Soporte invitó a Paula Soto como administradora; Paula fijó su contraseña con el enlace, entró y vio solo
+  su empresa: siniestralidad de 100,0 %, y POL-1005 (Vida) hoy en 160 % y 203 % al renovar.
+
+Caso 2, Avisar (OE2)
+- Alertas: 5 pólizas para avisar; 3 pasarían el 75 % al renovar y 2 ya lo pasaron. Comisión en riesgo:
+  $2,6 MM al año.
+- POL-1001: hoy 70 %, si sigue así 76 % al renovar (1 de marzo de 2027), sin avisar.
+- Aviso enviado a María Rojas. Asunto: «POL-1001: si sigue así, pasaría el 75 % al renovar». Mensaje: «La
+  siniestralidad de la póliza de Salud POL-1001 subió de 60 % a 70 % en los últimos 12 meses. Si sigue así,
+  llegaría a 76 % en el 1T 2027, cuando renueva (1 de marzo de 2027). Sobre 75 %, la aseguradora sube el
+  precio del seguro o puede no renovarlo. En el simulador puedes ver cuánto conviene bajar los siniestros;
+  armemos juntos un plan.»
+- María lo recibió en la campana y el aviso la llevó al simulador de POL-1001.
+
+Caso 3, Simular (OE3)
+- Si no hacen nada: 76 % al renovar, en el 1T 2027; sobre el 75 %, la aseguradora pediría subir el precio
+  cerca de 1,3 % o podría no renovar.
+- Con siniestros 10 % más bajos: 68,4 %, con $304.000 menos en siniestros ese trimestre; bajo el 75 %,
+  renovaría sin subir el precio.
+- Comisión anual de Buk: $1,3 MM (8 % de la prima). María guardó la simulación como meta del plan.
+
+Caso 4, Actuar (OE4)
+- María agregó 3 tareas: campaña de vacunación (Diego Fuentes, 15-12-2026), pausas activas (María Rojas,
+  31-12-2026) y revisión de los siniestros más altos con la aseguradora (Soporte, 15-01-2027).
+- Diego recibió el aviso «Te asignaron una tarea», no tiene el botón para agregar tareas y marcó la suya
+  como hecha.
+- Soporte, en Planes de acción: POL-1001 en curso, 1 de 3 tareas.
+
+Caso 5, Renovar (OE5)
+- Soporte registró «Renovada sin alza», con la nota «Renovada sin alza: la aseguradora valoró el plan de
+  prevención.» El plan quedó cerrado.
+- Renovaciones: 100 % renovadas (1 de 1), comisión conservada de $1,3 MM al año, 1 de 1 con plan de acción.
+- María recibió «POL-1001 se renovó sin alza».
+
+Después del recorrido, la base del servidor volvió a sus datos iniciales.
